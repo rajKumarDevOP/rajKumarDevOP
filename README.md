@@ -36,11 +36,11 @@ I'm a DevOps Engineer with 3+ years' experience in DevOps, DevSecOps, and IT ope
 
 | Area | Skills |
 |------|--------|
-| **Container Orchestration** | Kubernetes, Kubespray, microk8s, Docker Compose, Container Networking |
+| **Container Orchestration** | EKS, Kubespray, microk8s, Docker Compose, Container Networking |
 | **Infrastructure-as-Code** | Terraform|
 | ** Infrastructure Platforms** | AWS , Data Centre VMs |
 | **Security** | TLS/SSL, SSH Hardening, Vulnerability Scanning (Trivy), Keycloak, HashiCorp Vault, OWASP, ZAP |
-| **CI/CD & Automation** | GitHub Actions, Jenkins, Pipeline Design, GitOps |
+| **CI/CD & Automation** | GitHub Actions, Jenkins, GitOps |
 | **Monitoring & Logging** | Prometheus, Grafana, Loki, Tempo, ELK Stack, Netdata |
 | **Scripting & Languages** | Bash, Python, HCL, YAML, Shell Scripting |
 | **Web & Load Balancing** | NGINX, HAProxy, Apache Tomcat, Apache2 |
